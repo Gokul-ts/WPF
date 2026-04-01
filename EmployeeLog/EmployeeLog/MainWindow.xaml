@@ -1,0 +1,32 @@
+﻿<Window x:Class="EmployeeLog.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UserDB"
+        mc:Ignorable="d"
+        Title="EmployeeLog" SizeToContent="WidthAndHeight" MinHeight="400" MinWidth="500">
+    <DockPanel>
+        <UniformGrid DockPanel.Dock="Bottom" Columns="3" Margin="5">
+            <Button Name="_AddBtn" Content="_Add" Width="100" Height="20" HorizontalAlignment="Right"/>
+            <Button Name="_EditBtn" Content="_Edit" Width="100" Height="20"/>
+            <Button Name="_DeleteBtn" Content="_Delete" Width="100" Height="20" HorizontalAlignment="Left"/>
+        </UniformGrid>
+        <ListView DockPanel.Dock="Top" Name="EmployeeList">
+            <ListView.View>
+                <GridView>
+                    <GridView.ColumnHeaderContainerStyle>
+                        <Style TargetType="GridViewColumnHeader">
+                            <Setter Property="MinWidth" Value="100"/>
+                        </Style>
+                    </GridView.ColumnHeaderContainerStyle>
+                    <GridViewColumn x:Name="IdColumn" Header="Id" DisplayMemberBinding="{Binding Id}"/>
+                    <GridViewColumn x:Name="NameColumn" Header="Name" DisplayMemberBinding="{Binding Name}"/>
+                    <GridViewColumn x:Name="EmailColumn" Header="Email" DisplayMemberBinding="{Binding Email}"/>
+                    <GridViewColumn x:Name="TeamColumn" Header="Team" DisplayMemberBinding="{Binding Team}"/>
+                    <GridViewColumn x:Name="RoleColumn" Header="Role" DisplayMemberBinding="{Binding Role}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </DockPanel>
+</Window>
