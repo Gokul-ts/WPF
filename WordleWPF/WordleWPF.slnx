@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WordleLib/WordleLib.csproj" />
+  <Project Path="WordleWPF/WordleWPF.csproj">
+    <BuildType Project="Debug" />
+  </Project>
+</Solution>
